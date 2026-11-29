@@ -208,6 +208,12 @@ return {
               desc = 'Toggle Git blame line',
               icon = toggle_icon(require('gitsigns.config').config.current_line_blame),
             },
+            {
+              'z',
+              function() Snacks.zen() end,
+              desc = 'Toggle Zen mode',
+              icon = function() return toggle_icon(Snacks.zen.win ~= nil) end,
+            },
           }
         end,
       },
