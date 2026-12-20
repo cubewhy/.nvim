@@ -89,13 +89,9 @@ return {
           settings = {
             basedpyright = {
               analysis = {
+                typeCheckingMode = 'standard',
                 diagnosticSeverityOverrides = {
                   reportUnusedImport = 'none',
-                  reportUnusedCallResult = 'none',
-                  reportUnknownVariableType = 'none',
-                  reportUnknownMemberType = 'none',
-                  reportUnknownArgumentType = 'none',
-                  reportUnannotatedClassAttribute = 'none',
                   reportOptionalMemberAccess = 'warning',
                 },
               },
